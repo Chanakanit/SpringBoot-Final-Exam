@@ -1,0 +1,19 @@
+# Build outputs
+target/
+build/
+*.class
+
+# IDE & Editors
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
